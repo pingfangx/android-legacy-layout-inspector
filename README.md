@@ -1,10 +1,3 @@
-# AndroidStudioX
-pingfangx Android Studio extensions
+# [Android Legacy Layout Inspector](legacy-layout-inspector)
 
-## [Legacy Layout Inspector](legacy-layout-inspector)
-旧版的布局检测。
-
-## [TemplateX](templatex)
-A pingfangx extension for file templates.
-
-扩展文件模板的工具。
+Android 旧版的布局检测工具。
