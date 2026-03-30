@@ -30,6 +30,7 @@ import com.android.tools.idea.profiling.capture.CaptureService;
 import com.android.tools.idea.stats.AndroidStudioUsageTracker;
 import com.google.wireless.android.sdk.stats.AndroidStudioEvent;
 import com.google.wireless.android.sdk.stats.LayoutInspectorEvent;
+import com.intellij.openapi.application.ApplicationManager;
 import com.intellij.openapi.fileEditor.FileEditor;
 import com.intellij.openapi.fileEditor.FileEditorManager;
 import com.intellij.openapi.fileEditor.OpenFileDescriptor;
@@ -121,7 +122,7 @@ public class LayoutInspectorCaptureTask extends Task.Backgroundable {
     try {
       Capture capture = service.createCapture(LayoutInspectorCaptureType.class, myData, service.getSuggestedName(myClient));
       final VirtualFile file = capture.getFile();
-      file.refresh(true, false, () -> UIUtil.invokeLaterIfNeeded(() -> {
+      file.refresh(true, false, () -> ApplicationManager.getApplication().invokeLater(() -> {
         OpenFileDescriptor descriptor = new OpenFileDescriptor(myProject, file);
         List<FileEditor> editors = FileEditorManager.getInstance(myProject).openEditor(descriptor, true);
 
