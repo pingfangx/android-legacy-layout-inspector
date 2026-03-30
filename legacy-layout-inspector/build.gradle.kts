@@ -7,7 +7,7 @@ plugins {
 }
 
 group = "com.pingfangx.plugin"
-version = "1.2.0"
+version = "1.3.0"
 
 repositories {
     mavenCentral()
@@ -38,6 +38,7 @@ tasks {
         sinceBuild.set("231")
         // set untilBuild undefined, update the plugin if it causes incompatibility errors
         // tested Hedgehog | 2023.1.1, Iguana | 2023.2.1 Canary 18
+        // 1.3.0 tested in Android Studio Panda 2 | 2025.3.2
         untilBuild.set("")
     }
 

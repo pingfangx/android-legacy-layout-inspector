@@ -1,5 +1,6 @@
-# Legacy Layout Inspector
-旧版的布局检测。
+# Android Legacy Layout Inspector
+
+Android 旧版的布局检测。
 
 ![](screenshot/LegacyLayoutInspector.png)
 
